@@ -127,14 +127,15 @@ npm run test              # Testes com Jest
 npm run quality:check     # Roda tudo (lint + type-check + test)
 ```
 
-## Variáveis de Ambiente
+## Configuração
 
-Configure no arquivo `.env`:
+Crie um arquivo `.env` na raiz do projeto com base em `.env.example`:
 
-```env
-EXPO_PUBLIC_API_URL=https://app.integrapsis.com.br/api
-EXPO_PUBLIC_ENV=production
+```bash
+cp .env.example .env
 ```
+
+Depois configure as variáveis necessárias para seu ambiente de desenvolvimento ou produção.
 
 ## Minha Atuação
 
