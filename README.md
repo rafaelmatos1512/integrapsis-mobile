@@ -2,7 +2,7 @@
 
 Aplicativo mobile para gerenciamento de clínicas de psicologia. Desenvolvido em React Native com Expo, o app oferece funcionalidades completas para pacientes, psicólogos e administradores.
 
-**Disponível na Play Store:** [IntegraPsis](https://play.google.com/store)
+**Disponível na Play Store:** [IntegraPsis App](https://play.google.com/store/apps/details?id=com.integrapsis.app&pcampaignid=web_share)
 
 ## Sobre o Aplicativo
 
@@ -95,47 +95,6 @@ O app é multi-tenant, seguindo a mesma arquitetura do backend (IntegraPsis web)
 ✅ Calendário interativo
 ✅ Ferramentas de IA (assistente, gravador, câmera)
 
-## Como Usar
-
-### Instalação
-
-```bash
-npm install
-```
-
-### Desenvolvimento
-
-```bash
-npm start          # Inicia o servidor Expo
-npm run android    # Testa no Android
-npm run ios        # Testa no iOS
-```
-
-### Build para Produção
-
-```bash
-npm run release:android   # Build Android com quality check
-npm run release:ios       # Build iOS com quality check
-```
-
-### Verificação de Qualidade
-
-```bash
-npm run lint:strict       # Lint strict (zero warnings)
-npm run type-check        # TypeScript strict mode
-npm run test              # Testes com Jest
-npm run quality:check     # Roda tudo (lint + type-check + test)
-```
-
-## Configuração
-
-Crie um arquivo `.env` na raiz do projeto com base em `.env.example`:
-
-```bash
-cp .env.example .env
-```
-
-Depois configure as variáveis necessárias para seu ambiente de desenvolvimento ou produção.
 
 ## Minha Atuação
 
@@ -151,18 +110,11 @@ Desenvolvi e mantenho o aplicativo mobile, contribuindo em:
 - Build e deployment via EAS
 - Testes com Jest
 
-## Integração com Backend
+## Sobre o Projeto
 
-O app consome APIs RESTful do backend IntegraPsis (Node.js/Express):
+Desenvolvido pela **IntegraTech** como parte da plataforma IntegraPsis para gestão de clínicas de psicologia. O app foi publicado na Play Store e está em uso por pacientes, psicólogos e administradores de clínicas.
 
-- Autenticação: `/api/auth`
-- Pacientes: `/api/patients`
-- Agendamentos: `/api/appointments`
-- Psicólogos: `/api/psychologists`
-- Secretária: `/api/secretary`
-- Solicitações: `/api/requests`
-
-Todos os endpoints usam JWT bearer token para autenticação.
+Este repositório documenta a arquitetura, stack técnico e funcionalidades do aplicativo mobile, servindo como portfólio técnico do desenvolvimento.
 
 ## Contato
 
