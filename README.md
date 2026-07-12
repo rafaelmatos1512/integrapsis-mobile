@@ -26,20 +26,6 @@ IntegraPsisMobile é a extensão mobile da plataforma IntegraPsis, trazendo toda
 - Aprovar/negar solicitações de consulta e folga dos psicólogos
 - Gerenciar usuários e permissões
 
-## Screenshots
-
-**Tela de Pacientes**
-Listagem com filtros por status e pagamento, mostrando estatísticas de ativos, inativos e convênio.
-
-**Tela de Agenda**
-Calendário visual com filtros por tipo de sessão e unidade, exibindo agendamentos do dia com opções de confirmar/cancelar.
-
-**Prontuário Eletrônico**
-Formulário estruturado com ferramentas de IA (assistente, gravador de voz, câmera), campos para queixas principais, notas e objetivos terapêuticos.
-
-**Dashboard Home**
-Visão geral com KPIs (total de pacientes, agendas, sessões concluídas, canceladas) e próximas sessões com ações rápidas.
-
 ## Stack Técnico
 
 | Camada | Tecnologias |
