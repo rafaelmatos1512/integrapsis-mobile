@@ -64,7 +64,7 @@ src/
 └── utils/            # Funções auxiliares
 ```
 
-O app é multi-tenant, seguindo a mesma arquitetura do backend (IntegraPsis web) para garantir paridade de funcionalidades.
+O app consome a API REST do IntegraPsis — backend em Node.js + Express + TypeScript com PostgreSQL — que também desenvolvo na IntegraTech. É multi-tenant: cada clínica acessa apenas seus próprios dados, com controle de acesso por papel (paciente, psicólogo, secretária/admin).
 
 ## Funcionalidades
 
@@ -84,11 +84,12 @@ O app é multi-tenant, seguindo a mesma arquitetura do backend (IntegraPsis web)
 
 ## Minha Atuação
 
-Desenvolvi e mantenho o aplicativo mobile, contribuindo em:
+Desenvolvi e mantenho o aplicativo mobile, além de contribuir no backend que ele consome:
 
 - Arquitetura e setup inicial com Expo Router
 - Desenvolvimento de telas (patient, psychologist, secretary)
 - Integração com APIs do backend via React Query
+- Desenvolvimento de endpoints no backend (Node.js + Express) para servir o app
 - Sistema de autenticação (login, biometria, JWT)
 - Gerenciamento de estado (Zustand + React Query)
 - Temas e dark mode
@@ -104,7 +105,6 @@ Este repositório documenta a arquitetura, stack técnico e funcionalidades do a
 
 ## Contato
 
-Rafael Lima de Matos
 - Email: rafaellima151204@gmail.com
-- LinkedIn: linkedin.com/in/rafael-lima-matos
-- GitHub: github.com/rafaelmatos1512
+- LinkedIn: [linkedin.com/in/rafael-lima-matos](https://www.linkedin.com/in/rafael-lima-matos)
+- GitHub: [github.com/rafaelmatos1512](https://github.com/rafaelmatos1512)
